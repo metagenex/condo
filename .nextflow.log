@@ -1,0 +1,190 @@
+Dec-22 15:03:29.433 [main] DEBUG nextflow.cli.Launcher - $> nextflow run main.nf -profile tomo
+Dec-22 15:03:29.578 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 26.10.9
+Dec-22 15:03:29.616 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/home/david/.nextflow/plugins; core-plugins: nf-agent-pi@0.6.1,nf-agent@0.2.0,nf-amazon@3.12.3,nf-azure@1.24.5,nf-cloudcache@0.6.2,nf-codecommit@0.6.1,nf-console@1.3.1,nf-google@1.29.2,nf-k8s@1.6.3,nf-seqera@0.26.4,nf-tower@1.32.2,nf-wave@1.22.8
+Dec-22 15:03:29.657 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Dec-22 15:03:29.658 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Dec-22 15:03:29.661 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.14.1 in 'deployment' mode
+Dec-22 15:03:29.680 [main] DEBUG nextflow.util.RetryConfig - Missing nextflow session - using default retry config
+Dec-22 15:03:29.836 [main] DEBUG nextflow.plugin.PluginUpdater - Using plugin repository: HttpPluginRepository [registry]; url=https://registry.nextflow.io/api
+Dec-22 15:03:29.843 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Dec-22 15:03:29.870 [main] DEBUG nextflow.config.ConfigCmdAdapter - Found config local: /home/david/ngs/condor/projects/v2/nextflow.config
+Dec-22 15:03:29.873 [main] DEBUG nextflow.config.ConfigCmdAdapter - Parsing config file: /home/david/ngs/condor/projects/v2/nextflow.config
+Dec-22 15:03:29.878 [main] DEBUG nextflow.config.ConfigParserFactory - Using config parser v2
+Dec-22 15:03:29.893 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `tomo`
+Dec-22 15:03:30.518 [main] DEBUG nextflow.config.ConfigBuilder - Available config profiles: [fomo, tomo, siech, full]
+Dec-22 15:03:30.584 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+Dec-22 15:03:30.585 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+Dec-22 15:03:30.617 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /home/david/.nextflow/secrets/store.json
+Dec-22 15:03:30.625 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [LocalSecretsProvider] - activable => LocalSecretsProvider
+Dec-22 15:03:30.676 [main] DEBUG nextflow.cli.CmdRun - Launching `main.nf` [pedantic_wright] - revision: 45c2a4ba14
+Dec-22 15:03:30.954 [main] WARN  nextflow.config.ConfigValidator - Unrecognized config option 'epi2melabs.tags'
+Dec-22 15:03:30.955 [main] WARN  nextflow.config.ConfigValidator - Unrecognized config option 'epi2melabs.icon'
+Dec-22 15:03:31.153 [main] DEBUG nextflow.Session - Session UUID: da3f8132-2ecd-4f7a-a27a-421d7f73edd2
+Dec-22 15:03:31.154 [main] DEBUG nextflow.Session - Run name: pedantic_wright
+Dec-22 15:03:31.155 [main] DEBUG nextflow.Session - Executor pool size: 6
+Dec-22 15:03:31.180 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+Dec-22 15:03:31.200 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=18; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Dec-22 15:03:31.261 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 26.10.9 build 15737
+  Created: 21-12-2026 16:00 UTC (17:00 CEST)
+  System: Linux 6.18.58.1-microsoft-standard-WSL2
+  Runtime: Groovy 4.0.33 on OpenJDK 64-Bit Server VM 21.0.13.1+2-1-24.04.1-Ubuntu
+  Encoding: UTF-8 (UTF-8)
+  Process: 80933@DESKTOP-66M3IH3 [127.0.1.1]
+  CPUs: 6 - Mem: 7.5 GB (76 MB) - Swap: 2 GB (1.9 GB)
+Dec-22 15:03:31.283 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+Dec-22 15:03:31.305 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 7; maxThreads: 1000
+Dec-22 15:03:31.493 [main] DEBUG nextflow.Session - Work-dir: /home/david/ngs/condor/projects/v2/work [ext2/ext3]
+Dec-22 15:03:31.640 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[K8sExecutor]
+Dec-22 15:03:31.688 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
+Dec-22 15:03:31.695 [main] DEBUG nextflow.Session - Observer factory (v2): DefaultObserverFactory
+Dec-22 15:03:31.800 [main] DEBUG nextflow.Session - Session start
+Dec-22 15:03:31.810 [main] DEBUG nextflow.script.ScriptLoaderFactory - Using script parser v2
+Dec-22 15:03:32.436 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
+Dec-22 15:03:32.794 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-22 15:03:32.795 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-22 15:03:32.803 [main] DEBUG nextflow.executor.Executor - [warm up] executor > local
+Dec-22 15:03:32.817 [main] DEBUG n.processor.LocalPollingMonitor - Creating local task monitor for executor 'local' > cpus=6; memory=7.5 GB; capacity=6; pollInterval=100ms; dumpInterval=5m
+Dec-22 15:03:32.828 [main] DEBUG n.processor.TaskPollingMonitor - >>> barrier register (monitor: local)
+Dec-22 15:03:32.880 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'INITDATA': maxForks=0; fair=false; array=0
+Dec-22 15:03:32.960 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-22 15:03:32.960 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-22 15:03:32.961 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'HEADERFIX': maxForks=0; fair=false; array=0
+Dec-22 15:03:32.965 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-22 15:03:32.965 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-22 15:03:32.966 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'CUTADAPT': maxForks=0; fair=false; array=0
+Dec-22 15:03:32.969 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-22 15:03:32.969 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-22 15:03:32.970 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'CHOPPER': maxForks=0; fair=false; array=0
+Dec-22 15:03:32.974 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-22 15:03:32.974 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-22 15:03:32.975 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'CUTADAPTEVAL': maxForks=0; fair=false; array=0
+Dec-22 15:03:32.979 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-22 15:03:32.979 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-22 15:03:32.980 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'SAVONT': maxForks=0; fair=false; array=0
+Dec-22 15:03:32.984 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-22 15:03:32.984 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-22 15:03:32.985 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'BLAST': maxForks=0; fair=false; array=0
+Dec-22 15:03:32.993 [main] DEBUG nextflow.Session - Process names: CUTADAPTEVAL, SAVONT, INITDATA, HEADERFIX, CHOPPER, CUTADAPT, BLAST
+Dec-22 15:03:32.997 [main] DEBUG nextflow.Session - Igniting dataflow network (9)
+Dec-22 15:03:33.007 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > INITDATA
+Dec-22 15:03:33.008 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > HEADERFIX
+Dec-22 15:03:33.009 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > CUTADAPT
+Dec-22 15:03:33.010 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > CHOPPER
+Dec-22 15:03:33.011 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > CUTADAPTEVAL
+Dec-22 15:03:33.012 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > SAVONT
+Dec-22 15:03:33.013 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > BLAST
+Dec-22 15:03:33.015 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+  _nf_script_32533bc94e93cd38: /home/david/ngs/condor/projects/v2/modules/cutadapt/module_cutadapt.nf
+  _nf_script_17efa0f01f207697: /home/david/ngs/condor/projects/v2/modules/initdata/module_initdata.nf
+  _nf_script_7497835627ab550e: /home/david/ngs/condor/projects/v2/modules/savont/module_savont.nf
+  _nf_script_4a34852b6f1a445b: /home/david/ngs/condor/projects/v2/modules/headerfix/module_headerfix.nf
+  Main: /home/david/ngs/condor/projects/v2/main.nf
+  _nf_script_1ad22608a2ae3de7: /home/david/ngs/condor/projects/v2/modules/blast/module_blast.nf
+  _nf_script_fc23a7a63a1e22b1: /home/david/ngs/condor/projects/v2/modules/chopper/module_chopper.nf
+Dec-22 15:03:33.016 [main] DEBUG nextflow.script.ScriptRunner - > Awaiting termination 
+Dec-22 15:03:33.016 [main] DEBUG nextflow.Session - Session await
+Dec-22 15:03:33.258 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:03:33.268 [Task submitter] INFO  nextflow.Session - [62/921a69] Submitted process > INITDATA (1)
+Dec-22 15:03:39.114 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 1; name: INITDATA (1); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/62/921a697df2494d1f4fe30ccbfd64d6]
+Dec-22 15:03:39.117 [Task monitor] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'TaskFinalizer' minSize=10; maxSize=18; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Dec-22 15:03:39.224 [TaskFinalizer-1] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'PublishDir' minSize=10; maxSize=18; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Dec-22 15:03:39.346 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:03:39.354 [Task submitter] INFO  nextflow.Session - [d8/939b76] Submitted process > HEADERFIX (1)
+Dec-22 15:03:39.426 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:03:39.435 [Task submitter] INFO  nextflow.Session - [7a/36d652] Submitted process > HEADERFIX (2)
+Dec-22 15:03:39.502 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:03:39.518 [Task submitter] INFO  nextflow.Session - [56/597f01] Submitted process > HEADERFIX (4)
+Dec-22 15:03:39.602 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:03:39.629 [Task submitter] INFO  nextflow.Session - [11/caef58] Submitted process > HEADERFIX (3)
+Dec-22 15:03:39.664 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:03:39.666 [Task submitter] INFO  nextflow.Session - [d6/259cf0] Submitted process > HEADERFIX (5)
+Dec-22 15:03:52.187 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 4; name: HEADERFIX (3); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/11/caef58bc00289568e095555f454102]
+Dec-22 15:03:52.281 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 2; name: HEADERFIX (1); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/d8/939b760ae75f921f021a198f4ee4df]
+Dec-22 15:03:52.365 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:03:52.370 [Task submitter] INFO  nextflow.Session - [b5/819c59] Submitted process > CUTADAPT (1)
+Dec-22 15:03:52.428 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:03:52.429 [Task submitter] INFO  nextflow.Session - [17/93da95] Submitted process > CUTADAPT (2)
+Dec-22 15:03:53.164 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 5; name: HEADERFIX (4); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/56/597f0147db5ea8c6e775c6ba130ff8]
+Dec-22 15:03:53.238 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 6; name: HEADERFIX (5); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/d6/259cf07167282ea757d698aeb2a6d4]
+Dec-22 15:03:53.268 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:03:53.276 [Task submitter] INFO  nextflow.Session - [3a/a13029] Submitted process > CUTADAPT (3)
+Dec-22 15:03:53.318 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:03:53.323 [Task submitter] INFO  nextflow.Session - [75/957d56] Submitted process > CUTADAPT (4)
+Dec-22 15:03:53.427 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 3; name: HEADERFIX (2); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/7a/36d6524acadfa31f89b570c2cecd6d]
+Dec-22 15:03:53.508 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:03:53.510 [Task submitter] INFO  nextflow.Session - [3e/6861d7] Submitted process > CUTADAPT (5)
+Dec-22 15:04:07.390 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 7; name: CUTADAPT (1); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/b5/819c5949fe86098a15501fcc77eaa7]
+Dec-22 15:04:07.482 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:04:07.486 [Task submitter] INFO  nextflow.Session - [e2/b0e653] Submitted process > CUTADAPTEVAL (1)
+Dec-22 15:04:08.197 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:04:08.202 [Task submitter] INFO  nextflow.Session - [df/058c69] Submitted process > CHOPPER (1)
+Dec-22 15:04:08.287 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 9; name: CUTADAPT (3); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/3a/a13029794332e1aed3310c62dc6203]
+Dec-22 15:04:08.386 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:04:08.387 [Task submitter] INFO  nextflow.Session - [87/2e82c7] Submitted process > CHOPPER (2)
+Dec-22 15:04:11.953 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 13; name: CHOPPER (1); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/df/058c6943fd3aa829a5bd86fd360b22]
+Dec-22 15:04:11.975 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:04:11.976 [Task submitter] INFO  nextflow.Session - [b3/4f730c] Submitted process > CUTADAPTEVAL (2)
+Dec-22 15:04:12.303 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 15; name: CHOPPER (2); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/87/2e82c7a00e5fefe6c33354d61f12b5]
+Dec-22 15:04:12.361 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:04:12.366 [Task submitter] INFO  nextflow.Session - [dd/eb32b0] Submitted process > SAVONT (1)
+Dec-22 15:04:13.179 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 10; name: CUTADAPT (4); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/75/957d56c9e7fd63564fda111b091a2d]
+Dec-22 15:04:13.228 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:04:13.246 [Task submitter] INFO  nextflow.Session - [54/a27595] Submitted process > SAVONT (2)
+Dec-22 15:04:14.977 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 8; name: CUTADAPT (2); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/17/93da957e1bed24bde95124183a3411]
+Dec-22 15:04:15.028 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:04:15.029 [Task submitter] INFO  nextflow.Session - [56/359e71] Submitted process > CUTADAPTEVAL (3)
+Dec-22 15:04:17.310 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 11; name: CUTADAPT (5); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/3e/6861d75ad7318e3a01fae62c385d78]
+Dec-22 15:04:17.337 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:04:17.362 [Task submitter] INFO  nextflow.Session - [27/412a3d] Submitted process > CHOPPER (3)
+Dec-22 15:04:19.972 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 18; name: CHOPPER (3); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/27/412a3d7a3e91e0dd5e858bc6f4e26f]
+Dec-22 15:04:20.007 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:04:20.026 [Task submitter] INFO  nextflow.Session - [5b/bc2447] Submitted process > CHOPPER (4)
+Dec-22 15:04:22.496 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 20; name: CHOPPER (4); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/5b/bc2447686baf62e3358300b02f2e91]
+Dec-22 15:04:22.527 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:04:22.528 [Task submitter] INFO  nextflow.Session - [2e/937ceb] Submitted process > CUTADAPTEVAL (4)
+Dec-22 15:04:22.826 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 16; name: SAVONT (1); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/dd/eb32b068bf1d3585b11e43b0908c10]
+Dec-22 15:04:22.857 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:04:22.864 [Task submitter] INFO  nextflow.Session - [80/717d3a] Submitted process > CUTADAPTEVAL (5)
+Dec-22 15:04:24.703 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 17; name: SAVONT (2); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/54/a27595ec32b0fe3480ae04388e87fb]
+Dec-22 15:04:24.728 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:04:24.728 [Task submitter] INFO  nextflow.Session - [cc/db8c7d] Submitted process > CHOPPER (5)
+Dec-22 15:04:28.043 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 22; name: CHOPPER (5); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/cc/db8c7d93e5d62bdb6330d4012e040d]
+Dec-22 15:04:28.081 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:04:28.084 [Task submitter] INFO  nextflow.Session - [e4/1d110e] Submitted process > SAVONT (3)
+Dec-22 15:04:37.311 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 24; name: SAVONT (3); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/e4/1d110ef762c6a7c3a5a7ec6b43a26a]
+Dec-22 15:04:37.351 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:04:37.356 [Task submitter] INFO  nextflow.Session - [aa/643297] Submitted process > SAVONT (4)
+Dec-22 15:04:40.706 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 14; name: CUTADAPTEVAL (2); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/b3/4f730c24604f666945e8c9c5ed1b7f]
+Dec-22 15:04:40.717 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:04:40.718 [Task submitter] INFO  nextflow.Session - [af/65420f] Submitted process > BLAST (1)
+Dec-22 15:04:41.366 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 12; name: CUTADAPTEVAL (1); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/e2/b0e653ee8a4f1e412acd6b04b7466e]
+Dec-22 15:04:41.400 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:04:41.401 [Task submitter] INFO  nextflow.Session - [a0/113748] Submitted process > BLAST (2)
+Dec-22 15:04:42.607 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 25; name: SAVONT (4); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/aa/643297aa627fb40b1946693e0acba0]
+Dec-22 15:04:42.658 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:04:42.659 [Task submitter] INFO  nextflow.Session - [64/52ff40] Submitted process > SAVONT (5)
+Dec-22 15:04:45.037 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 27; name: BLAST (2); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/a0/113748885016bcb80ebc37d8741824]
+Dec-22 15:04:45.071 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:04:45.072 [Task submitter] INFO  nextflow.Session - [40/323d67] Submitted process > BLAST (3)
+Dec-22 15:04:45.106 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 26; name: BLAST (1); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/af/65420f85d63ba2ea40c40003fbc022]
+Dec-22 15:04:45.141 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:04:45.143 [Task submitter] INFO  nextflow.Session - [66/511a7e] Submitted process > BLAST (4)
+Dec-22 15:04:46.162 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 19; name: CUTADAPTEVAL (3); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/56/359e71e53fa6ec87c7b65e17ddaa8e]
+Dec-22 15:04:47.008 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 29; name: BLAST (3); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/40/323d676c5919d82b7f9b116e8d5830]
+Dec-22 15:04:47.162 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 30; name: BLAST (4); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/66/511a7e9b0c06068f68560fad8bc6e4]
+Dec-22 15:04:48.212 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 28; name: SAVONT (5); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/64/52ff40aeaa8d079b7fb6abbb954079]
+Dec-22 15:04:48.248 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-22 15:04:48.249 [Task submitter] INFO  nextflow.Session - [da/981055] Submitted process > BLAST (5)
+Dec-22 15:04:49.385 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 21; name: CUTADAPTEVAL (4); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/2e/937ceb291e9da20001ea66f56ccadf]
+Dec-22 15:04:49.503 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 31; name: BLAST (5); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/da/9810552c8cba9a8abb6d0e5c9edf5c]
+Dec-22 15:04:50.563 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 23; name: CUTADAPTEVAL (5); status: COMPLETED; exit: 0; error: -; workDir: /home/david/ngs/condor/projects/v2/work/80/717d3a69b711825fd6a7fc340cd7a0]
+Dec-22 15:04:50.583 [main] DEBUG nextflow.Session - Session await > all processes finished
+Dec-22 15:04:50.663 [Task monitor] DEBUG n.processor.TaskPollingMonitor - <<< barrier arrives (monitor: local) - terminating tasks monitor poll loop
+Dec-22 15:04:50.665 [main] DEBUG nextflow.Session - Session await > all barriers passed
+Dec-22 15:04:50.679 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'TaskFinalizer' shutdown completed (hard=false)
+Dec-22 15:04:50.683 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'PublishDir' shutdown completed (hard=false)
+Dec-22 15:04:50.701 [main] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=31; failedCount=0; ignoredCount=0; cachedCount=0; pendingCount=0; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=0; succeedDuration=6m 26s; failedDuration=0ms; cachedDuration=0ms;loadCpus=0; loadMemory=0; peakRunning=6; peakCpus=6; peakMemory=0; ]
+Dec-22 15:04:50.745 [main] DEBUG nextflow.cache.CacheDB - Closing CacheDB done
+Dec-22 15:04:50.772 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'FileTransfer' shutdown completed (hard=false)
+Dec-22 15:04:50.774 [main] DEBUG nextflow.script.ScriptRunner - > Execution complete -- Goodbye
